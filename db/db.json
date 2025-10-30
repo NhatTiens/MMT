@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "123",
+      "sessionid": "4855036273912530590"
+    },
+    {
+      "id": 2,
+      "username": "tien",
+      "password": "456",
+      "sessionid": "3143635460532680341"
+    }
+  ]
+}
